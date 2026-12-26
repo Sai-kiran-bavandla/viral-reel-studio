@@ -1,0 +1,9 @@
+.venv/
+build/
+output/
+.temp/
+Export/
+Raw Footage/
+motion/captions.json
+__pycache__/
+*.pyc

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "historyId": "9e09774b-6bc0-49a8-8329-8d32a0639c75",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "captions.json": {
+      "hash": "7790eab0be4a8a5d90ee6d29d3a2971ced1f83956546e4b7c9d518b9213b30de",
+      "content": "/Users/saitejabavandla/.cache/hyperframes/history/9e09774b-6bc0-49a8-8329-8d32a0639c75/blobs/77/7790eab0be4a8a5d90ee6d29d3a2971ced1f83956546e4b7c9d518b9213b30de"
+    },
+    "index.html": {
+      "hash": "4d851d526a0691529d1886b4138f7e8e7259d5da0548f71a0504b9afc55e7aa2",
+      "content": "/Users/saitejabavandla/.cache/hyperframes/history/9e09774b-6bc0-49a8-8329-8d32a0639c75/blobs/4d/4d851d526a0691529d1886b4138f7e8e7259d5da0548f71a0504b9afc55e7aa2"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "52ed721a-bb89-4cbb-9220-773628b49948",
+      "completedAt": 1798255251916,
+      "output": "/Users/saitejabavandla/viral-reel-studio/build/motion_overlay.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

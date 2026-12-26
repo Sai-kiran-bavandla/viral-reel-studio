@@ -1,0 +1,1 @@
+Stop scrolling for three seconds. You can now turn a plain text script into a finished vertical reel right on your machine. Edge TTS generates crisp narration, Whisper maps every single word timestamp, HyperFrames renders kinetic motion graphics from pure HTML, and FFmpeg stitches everything into a ready-to-post MP4.
